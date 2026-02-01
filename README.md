@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Aniket 👋
 
-<!--
-**Aniket1308-dev/Aniket1308-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Full Stack Developer passionate about building **scalable APIs, authentication systems, and service-based architectures**.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Backend:** Node.js, Express.js, TypeScript  
+- **Frontend:** React.js, TypeScript  
+- **Databases:** MongoDB, PostgreSQL  
+- **ORM:** TypeORM  
+- **Auth & Security:** JWT Authentication, Role-Based Access Control (RBAC)  
+- **DevOps & Tools:** Docker, Git, GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I’m Working On
+- Backend microservices using Node.js & TypeScript  
+- Authentication & authorization systems  
+- Dockerized services for local development  
+- Improving backend architecture & API design  
+
+### 📂 Featured Projects
+- 🔐 **Auth Service** – JWT-based authentication & RBAC  
+- 📦 **Catalog Service** – Backend microservice for product/catalog management  
+- 🧑‍💻 **Admin UI** – React + TypeScript admin dashboard  
+
+🔗 **LinkedIn:** (already linked on profile)
+
+Always learning, always building.
