@@ -1,26 +1,41 @@
-## Hi, I'm Aniket 👋
+# 🍕 Pizzaria — Production-Grade Distributed E-Commerce Platform
 
-Backend-focused Full Stack Developer passionate about building **scalable APIs, authentication systems, and service-based architectures**.
+> A multi-tenant pizza ordering platform built with microservices, event-driven architecture, and deployed live on AWS EKS.
 
-### 🛠 Tech Stack
-- **Backend:** Node.js, Express.js, TypeScript  
-- **Frontend:** React.js, TypeScript  
-- **Databases:** MongoDB, PostgreSQL  
-- **ORM:** TypeORM  
-- **Auth & Security:** JWT Authentication, Role-Based Access Control (RBAC)  
-- **DevOps & Tools:** Docker, Git, GitHub  
+🌐 *Live:* [pizzaria.buzz](https://www.pizzaria.buzz)
 
-### 🚀 What I’m Working On
-- Backend microservices using Node.js & TypeScript  
-- Authentication & authorization systems  
-- Dockerized services for local development  
-- Improving backend architecture & API design  
+-----
 
-### 📂 Featured Projects
-- 🔐 **Auth Service** – JWT-based authentication & RBAC  
-- 📦 **Catalog Service** – Backend microservice for product/catalog management  
-- 🧑‍💻 **Admin UI** – React + TypeScript admin dashboard  
+## 🏗️ Services
 
-🔗 **LinkedIn:** (already linked on profile)
+|Service             |Description                                    |
+|--------------------|-----------------------------------------------|
+|auth-service        |JWT authentication + RBAC using PostgreSQL     |
+|catalog-service     |Products, categories & toppings using MongoDB  |
+|order-service       |Orders, coupons & Stripe payments using MongoDB|
+|notification-service|Kafka consumer + email notifications           |
+|ws-service          |Real-time order tracking via WebSockets        |
+|client-ui           |Customer frontend — Next.js 14 + shadcn/ui     |
+|admin-ui            |Admin dashboard — React + Vite + Ant Design    |
 
-Always learning, always building.
+-----
+
+## 🚀 Tech Stack
+
+*Frontend:* Next.js 14, React, Vite, TypeScript, shadcn/ui, Ant Design, Redux Toolkit, Zustand
+
+*Backend:* Node.js, Express.js, REST APIs, WebSockets
+
+*Databases:* PostgreSQL, MongoDB, Redis
+
+*Messaging:* Apache Kafka
+
+*Auth & Payments:* JWT, Stripe
+
+*Testing:* Jest, Vitest, Supertest, SonarCloud (~70% coverage)
+
+*DevOps:* Docker, Kubernetes, ArgoCD, GitHub Actions, AWS EKS, Nginx, Kong
+
+-----
+
+> 🔍 Actively seeking internship opportunities in Backend / Full-Stack / DevOps engineering.
