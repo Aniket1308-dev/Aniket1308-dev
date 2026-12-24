@@ -1,41 +1,47 @@
-# 🍕 Pizzaria — Production-Grade Distributed E-Commerce Platform
+# Hi, I'm Aniket Vakkithody
 
-> A multi-tenant pizza ordering platform built with microservices, event-driven architecture, and deployed live on AWS EKS.
+Full-Stack Developer focused on building scalable web applications, backend systems, and cloud-native microservices.
 
-🌐 *Live:* [pizzaria.buzz](https://www.pizzaria.buzz)
+- **Portfolio:** [aniket-vakkithody.vercel.app](https://aniket-vakkithody.vercel.app)
+- **LinkedIn:** [linkedin.com/in/aniket-vakkithody](https://linkedin.com/in/aniket-vakkithody)
+- **Email:** [vakkithodyaniket@gmail.com](mailto:vakkithodyaniket@gmail.com)
+- **Location:** Pune, India
 
------
+---
 
-## 🏗️ Services
+### Featured Projects
 
-|Service             |Description                                    |
-|--------------------|-----------------------------------------------|
-|auth-service        |JWT authentication + RBAC using PostgreSQL     |
-|catalog-service     |Products, categories & toppings using MongoDB  |
-|order-service       |Orders, coupons & Stripe payments using MongoDB|
-|notification-service|Kafka consumer + email notifications           |
-|ws-service          |Real-time order tracking via WebSockets        |
-|client-ui           |Customer frontend — Next.js 14 + shadcn/ui     |
-|admin-ui            |Admin dashboard — React + Vite + Ant Design    |
+#### [Pizzaria.buzz](https://pizzaria.buzz) — Microservice E-Commerce Platform
+A multi-tenant pizza ordering platform with 5 microservices deployed on **AWS EKS** using **ArgoCD GitOps** and **GitHub Actions CI/CD**.
+- **Stack:** Next.js 14, React + Vite, Node.js, PostgreSQL, MongoDB, Redis, Kafka, Stripe, WebSockets, Docker, Kubernetes, Nginx Ingress
+- **Highlights:** 100/100 Lighthouse customer UI, event-driven notifications, real-time order tracking, ~70% test coverage (SonarCloud)
 
------
+#### [Credex AI Spend Audit](https://credex-spend-audit.vercel.app/) — Full-Stack SaaS Tool
+An audit tool for AI tool subscriptions that flags overspend and tracks pricing changes over time.
+- **Stack:** Next.js 14, TypeScript, Supabase (PostgreSQL), Claude API, Resend, GitHub Actions, Vercel
+- **Highlights:** Deterministic rule engine, shareable audit URLs, pricing-change snapshots & diff views, automated CI (lint + Vitest)
 
-## 🚀 Tech Stack
+> Architecture diagrams and live demos for these projects are available on my [portfolio](https://aniket-vakkithody.vercel.app).
 
-*Frontend:* Next.js 14, React, Vite, TypeScript, shadcn/ui, Ant Design, Redux Toolkit, Zustand
+---
 
-*Backend:* Node.js, Express.js, REST APIs, WebSockets
+### Experience
 
-*Databases:* PostgreSQL, MongoDB, Redis
+**Full Stack Developer Intern — Nebeskie Labs Pvt. Ltd.** *(Jul 2026 – Oct 2026)*
+- Documented **Enture**, an Industrial IoT platform across Digital Twin, EMS, MES, Analytics, and Modbus / OPC UA / MQTT / S7 protocols
+- Built a full-stack dashboard replica with **Next.js, Redux Toolkit, Node.js, Express, and PostgreSQL** (JWT auth + bcrypt)
+- Prototyped a **React Flow** SLD editor and theme switcher
 
-*Messaging:* Apache Kafka
+---
 
-*Auth & Payments:* JWT, Stripe
+### Tech Stack
 
-*Testing:* Jest, Vitest, Supertest, SonarCloud (~70% coverage)
-
-*DevOps:* Docker, Kubernetes, ArgoCD, GitHub Actions, AWS EKS, Nginx, Kong
-
------
-
-> 🔍 Actively seeking internship opportunities in Backend / Full-Stack / DevOps engineering.
+| Area | Technologies |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, Java |
+| **Frontend** | React.js, Next.js, Redux Toolkit, Tailwind CSS, shadcn/ui |
+| **Backend** | Node.js, Express.js, REST APIs, WebSockets, Apache Kafka |
+| **Databases & Caching** | PostgreSQL, MongoDB, Redis, TypeORM, Mongoose |
+| **Auth & Payments** | JWT, Stripe |
+| **Testing** | Jest, Vitest, Supertest, SonarCloud |
+| **DevOps & Cloud** | Docker, Kubernetes, ArgoCD, AWS (EKS, S3, Route 53), Nginx, Kong, GitHub Actions |
